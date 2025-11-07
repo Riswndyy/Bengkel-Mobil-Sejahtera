@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bengkel Mobil Sejahtera</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      position: relative;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80') center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #102542;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffb703;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 30px;
+      color: #102542;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: #ffb703;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 10px;
+    }
+
+    /* Profil */
+    #profil p {
+      text-align: center;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: auto;
+      color: #555;
+    }
+
+    /* Layanan */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 25px;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card h3 {
+      color: #102542;
+      margin-bottom: 10px;
+    }
+
+    /* Formulir */
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea, select {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    button {
+      padding: 12px;
+      background: linear-gradient(90deg, #ffb703, #ff8800);
+      color: white;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+
+    #successMsg {
+      text-align: center;
+      color: green;
+      margin-top: 15px;
+      font-weight: 600;
+    }
+
+    /* Kontak */
+    .contact-info {
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    footer {
+      background-color: #102542;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    /* Responsif */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bengkel Mobil Sejahtera</h1>
+    <p>Perawatan dan Servis Mobil Terpercaya Sejak 2005</p>
+  </header>
+
+  <nav>
+    <a href="#profil">Profil</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#pesan">Pesan Servis</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="profil">
+    <h2>Profil Bengkel</h2>
+    <p>
+      Bengkel Mobil Sejahtera adalah bengkel modern yang melayani perawatan, servis ringan hingga berat untuk semua merek mobil.
+      Kami memiliki teknisi berpengalaman, peralatan canggih, dan pelayanan cepat untuk kenyamanan kendaraan Anda.
+    </p>
+  </section>
+
+  <section id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Servis Ringan</h3>
+        <p>Pemeriksaan berkala, ganti oli, filter, dan pengecekan mesin dasar.</p>
+      </div>
+      <div class="service-card">
+        <h3>Servis Berat</h3>
+        <p>Perbaikan mesin, transmisi, sistem rem, dan suspensi kendaraan.</p>
+      </div>
+      <div class="service-card">
+        <h3>Perawatan AC</h3>
+        <p>Servis, cuci AC, tambah freon, dan pengecekan kebocoran sistem pendingin.</p>
+      </div>
+      <div class="service-card">
+        <h3>Body Repair & Cat</h3>
+        <p>Perbaikan bodi, poles, dan pengecatan dengan hasil profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pesan">
+    <h2>Form Pemesanan Servis</h2>
+    <form id="servisForm">
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="text" placeholder="Tipe Mobil (contoh: Avanza, Civic, dll)" required>
+      <input type="date" required>
+      <select required>
+        <option value="">Pilih Jenis Servis</option>
+        <option>Servis Ringan</option>
+        <option>Servis Berat</option>
+        <option>Perawatan AC</option>
+        <option>Body Repair & Cat</option>
+      </select>
+      <textarea rows="3" placeholder="Catatan tambahan (opsional)"></textarea>
+      <button type="submit">Kirim Pemesanan</button>
+    </form>
+    <p id="successMsg" style="display:none;">✅ Pemesanan berhasil dikirim!</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <div class="contact-info">
+      <p>📍 Alamat: Jl. cimahi No. 45, bandung </p>
+      <p>📞 Telepon: 083164833899</p>
+      <p>⏰ Jam Buka: Senin - Sabtu (08.00 - 17.00)</p>
+      <p>💬 WhatsApp: <a href="https://wa.me/6283164833899" style="color:#ff8800;text-decoration:none;">Klik untuk chat langsung</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Bengkel Mobil Sejahtera | Semua Hak Dilindungi
+  </footer>
+
+  <script>
+    const form = document.getElementById('servisForm');
+    const msg = document.getElementById('successMsg');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      msg.style.display = 'block';
+      form.reset();
+      setTimeout(() => msg.style.display = 'none', 3000);
+    });
+  </script>
+</body>
+</html>
